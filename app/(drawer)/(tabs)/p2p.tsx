@@ -1,10 +1,15 @@
-import PageHeader from '../../../src/components/PageHeader';
-import Screen from '../../../src/components/Screen';
+import { useEffect } from 'react';
+import { useRouter } from 'expo-router';
+import { View } from 'react-native';
 
 export default function P2PScreen() {
+  const router = useRouter();
+
+  useEffect(() => {
+    router.replace('/(drawer)/people');
+  }, [router]);
+
   return (
-    <Screen>
-      <PageHeader title="P2P" subtitle="People-to-people payments" />
-    </Screen>
+    <View />
   );
 }
